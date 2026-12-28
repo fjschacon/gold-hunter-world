@@ -28,6 +28,12 @@ Caça ao tesouro no mapa do mundo de verdade. Você lê a pista, acha o lugar no
 
 Tem também um desafio diário de 5 lugares em 2 minutos, 45 relíquias para colecionar, partidas com amigos e 7 línguas: português, inglês, espanhol, francês, alemão, japonês e chinês.
 
+### O mapa
+
+O mapa é do mundo inteiro, com ruas, prédios e relevo em 3D. É nele que se cava.
+
+![Centro de São Paulo em 3D no mapa do jogo, com as três pás do dia no alto](imagens/mapa-3d.jpg)
+
 ## A trajetória
 
 A ideia tem mais de um ano. Comecei por conta própria, montando o jogo no Base44, e depois segui com a ajuda do Gemini. Foram várias versões até eu saber como a caçada devia funcionar, o que valia prêmio e que cara o jogo teria.

@@ -28,6 +28,12 @@ A treasure hunt on the real world map. You read the clue, find the place on the 
 
 There is also a daily challenge with 5 places in 2 minutes, 45 relics to collect, games with friends and 7 languages: Portuguese, English, Spanish, French, German, Japanese and Chinese.
 
+### The map
+
+The map covers the whole world, with streets, buildings and terrain in 3D. This is where you dig.
+
+![Downtown São Paulo in 3D on the game's map, with the day's three shovels at the top](imagens/mapa-3d.jpg)
+
 ## The road here
 
 The idea is more than a year old. I started on my own, building the game in Base44, and then kept going with help from Gemini. It took several versions before I knew how a hunt should work, what deserved a prize and what the game should look like.
