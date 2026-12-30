@@ -6,9 +6,35 @@ Caça ao tesouro no mapa do mundo de verdade. Você lê a pista, acha o lugar no
 
 **[Jogar agora](https://goldhunter-fub.pages.dev)** (grátis, no navegador do celular ou do computador)
 
-![A rua do jogo, com a loja, o Banco, a guilda e a Arena](imagens/pt-rua-larga.jpg)
+![A rua do jogo, com a loja, o Banco, a guilda, a Arena e uma menina brincando com o cachorro](imagens/pt-rua-larga.jpg)
 
-## O jogo
+## A história
+
+Um explorador saiu de casa e não voltou. O sobrinho, Nilo, só queria assinar um papel e ir embora. Na sala ficaram um globo torto, um gato sem dono e um caderno com quinze entregas que o tio não terminou.
+
+<table>
+<tr>
+<td width="33%" align="center"><b>Assine</b><br><br><img src="imagens/pt-historia-assinar.jpg" width="250" alt="Papel antigo de cartório assinado com o dedo"><br><br>São três papéis, assinados com o dedo.</td>
+<td width="33%" align="center"><b>Abra a porta</b><br><br><img src="imagens/pt-historia-porta.jpg" width="250" alt="Porta verde meio aberta numa parede de pedra, com um globo lá dentro"><br><br>Cada folha da porta abre com um toque. O globo se levanta, o livro se puxa.</td>
+<td width="33%" align="center"><b>Leia o caderno</b><br><br><img src="imagens/pt-historia-caderno.jpg" width="250" alt="Bilhete escrito à mão preso na primeira página do caderno"><br><br>Cada página é uma entrega. Algumas ainda esperam.</td>
+</tr>
+</table>
+
+Já dá para jogar 16 episódios, em 5 campanhas, e mais 8 entregas curtas. Em cada um, a pessoa lê e ouve as cartas, acha os lugares no mapa e decide como a história termina. Os personagens têm voz própria. O começo está em português, inglês e espanhol; as campanhas, por enquanto, só em português.
+
+## Uma caçada
+
+<table>
+<tr>
+<td width="33%" align="center"><b>1. Use os itens</b><br><br><img src="imagens/pt-caca-radar.jpg" width="250" alt="Mapa do Brasil com duas linhas azuis em volta de uma bandeira e o radar marcando 934 km"><br><br>O Radar mede a distância: o tesouro está entre as duas linhas.</td>
+<td width="33%" align="center"><b>2. Cave</b><br><br><img src="imagens/pt-caca-quente.jpg" width="250" alt="Morros do Rio de Janeiro em relevo 3D, com um X vermelho onde a pessoa cavou"><br><br>Errou por 457 metros. A tela esquenta quando está perto.</td>
+<td width="33%" align="center"><b>3. Abra o baú</b><br><br><img src="imagens/pt-caca-bau.jpg" width="250" alt="Baú aberto cheio de moedas de ouro e pedras"><br><br>Era o Cristo Redentor. Prints da caçada de treino, que ensina a jogar.</td>
+</tr>
+</table>
+
+## A vila
+
+Os moradores têm rotina: fazem compras, conversam, passeiam com os cachorros e voltam para casa.
 
 <table>
 <tr>
@@ -36,7 +62,14 @@ O mapa é do mundo inteiro, com ruas, prédios e relevo em 3D. É nele que se ca
 
 ## A trajetória
 
-A ideia tem mais de um ano. Comecei por conta própria, montando o jogo no Base44, e depois segui com a ajuda do Gemini. Foram várias versões até eu saber como a caçada devia funcionar, o que valia prêmio e que cara o jogo teria.
+A ideia tem mais de um ano. O logo e a tela abaixo são do começo, entre setembro e outubro de 2025. Comecei por conta própria, montando o jogo no Base44, e depois segui com a ajuda do Gemini. Foram várias versões até eu saber como a caçada devia funcionar, o que valia prêmio e que cara o jogo teria.
+
+<table>
+<tr>
+<td width="36%" align="center"><img src="imagens/antes-logo.jpg" width="260" alt="Logo antigo: um X dourado dentro de uma bússola azul e rosa"><br><br>O logo daquela época</td>
+<td width="64%" align="center"><img src="imagens/antes-primeira-tela.jpg" width="500" alt="Uma das primeiras telas do jogo, com cartões de nível, pontos e duas caçadas"><br><br>Uma das primeiras telas, 1º de outubro de 2025</td>
+</tr>
+</table>
 
 Em dezembro de 2026 passei a trabalhar com o Claude e o projeto acelerou. Com as regras já pensadas, a versão atual foi construída do zero em uma semana e entrou no ar.
 
@@ -62,12 +95,14 @@ Eu não sou programador. Criei o jogo, escrevi as regras, escolhi o visual, test
 | Servidor e banco de dados | Supabase (PostgreSQL) |
 | Cenários e objetos 3D | Blender, modelados por código em Python |
 | Luz, chuva e fogo | WebGL |
+| Vozes | Kokoro, ElevenLabs e Muse |
+| Música | Composta por código, com instrumentos gravados de verdade (VSCO 2 CE) |
 | Hospedagem | Cloudflare Pages |
 
 Três decisões do projeto:
 
 - **O tesouro fica no servidor.** O aplicativo nunca recebe a resposta, e quem confere o palpite é o banco de dados. O mesmo vale para os Golds.
-- **Custo zero.** Tudo roda em planos gratuitos.
+- **Servidor sem custo.** O jogo, o banco de dados e o site rodam em planos gratuitos. Só parte das vozes saiu de um plano pago, de um dólar.
 - **Celular simples também joga.** O jogo percebe quando o aparelho está pesado e troca os efeitos por versões leves.
 
 ## O código
@@ -76,6 +111,6 @@ O código fica num repositório privado, porque nele estão as regras contra tra
 
 ## Créditos
 
-Texturas, objetos e céus: [Poly Haven](https://polyhaven.com) (CC0). Mapa: © colaboradores do [OpenStreetMap](https://www.openstreetmap.org/copyright), [OpenMapTiles](https://openmaptiles.org) e [OpenFreeMap](https://openfreemap.org). Relevo: [Mapterhorn](https://mapterhorn.com).
+Texturas, objetos e céus: [Poly Haven](https://polyhaven.com) (CC0). Instrumentos: VSCO 2 Community Edition (CC0). Vozes: Kokoro, ElevenLabs e Muse, feitas por computador. Mapa: © colaboradores do [OpenStreetMap](https://www.openstreetmap.org/copyright), [OpenMapTiles](https://openmaptiles.org) e [OpenFreeMap](https://openfreemap.org). Relevo: [Mapterhorn](https://mapterhorn.com).
 
 Criação e direção: [Flávio Chacon](https://github.com/fjschacon)
